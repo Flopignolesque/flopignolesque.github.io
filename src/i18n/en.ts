@@ -48,7 +48,7 @@ const en: UI = {
   stats: {
     title: 'In numbers',
     items: [
-      { value: 3, prefix: '', suffix: ' months', label: 'building Nocturne solo' },
+      { value: 3, prefix: '', suffix: ' months', label: 'running Nocturne solo' },
       { value: 10, prefix: '', suffix: '+', label: 'PCs built' },
       { value: 896, prefix: '', suffix: '', label: 'PIX score (level 7)' },
       { value: null, prefix: '', suffix: 'B2', label: 'English level' },

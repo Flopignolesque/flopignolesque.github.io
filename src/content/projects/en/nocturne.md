@@ -1,6 +1,6 @@
 ---
 title: Nocturne
-tagline: A Discord-style social network I built on my own in 3 months.
+tagline: A Discord-style social network I designed and led on my own in 3 months, built with AI assistance.
 kind: Side project
 year: "2026"
 tags: [React, Node.js, TypeScript, Socket.io, WebRTC, PostgreSQL, Prisma]
@@ -32,10 +32,11 @@ I wanted to know if I could build a real-time app end to end, without following 
 
 - Voice: getting audio between browsers (WebRTC, ICE, NAT) and keeping presence accurate when someone drops.
 - Permissions: a role, a channel, per-channel exceptions. Without a clear priority rule, you end up granting access by mistake.
-- Doing it all alone: backend, frontend, database, deployment.
+- Running the whole project on my own (backend, frontend, database, deployment), reviewing and testing the AI-assisted code.
 
 ## What I learned
 
 - How modern authentication works, and why each layer is there.
 - Real-time: rooms, presence, reconnections.
 - An app that works is not a secure app. Hence the audit I'm running now.
+- Reviewing code I didn't write line by line to look for vulnerabilities.

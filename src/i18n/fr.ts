@@ -47,7 +47,7 @@ const fr = {
   stats: {
     title: 'En chiffres',
     items: [
-      { value: 3, prefix: '', suffix: ' mois', label: 'de dev solo sur Nocturne' },
+      { value: 3, prefix: '', suffix: ' mois', label: 'de projet en solo sur Nocturne' },
       { value: 10, prefix: '', suffix: '+', label: 'PC montés' },
       { value: 896, prefix: '', suffix: '', label: 'PIX (niveau 7)' },
       { value: null, prefix: '', suffix: 'B2', label: 'en anglais' },

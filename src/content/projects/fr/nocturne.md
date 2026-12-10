@@ -1,6 +1,6 @@
 ---
 title: Nocturne
-tagline: Un réseau social type Discord, développé seul en 3 mois.
+tagline: Un réseau social type Discord, conçu et piloté seul en 3 mois, développé avec l'aide de l'IA.
 kind: Projet perso
 year: "2026"
 tags: [React, Node.js, TypeScript, Socket.io, WebRTC, PostgreSQL, Prisma]
@@ -32,10 +32,11 @@ Je voulais savoir si j'étais capable de construire une vraie appli temps réel,
 
 - Le vocal : faire passer l'audio entre navigateurs (WebRTC, ICE, NAT) et garder une présence fiable quand quelqu'un coupe sa connexion.
 - Les permissions : un rôle, un salon, des exceptions par salon. Il faut une règle de priorité claire, sinon on ouvre des accès par erreur.
-- Tout faire seul : back, front, base de données, déploiement.
+- Piloter seul tout le projet (back, front, base de données, déploiement) en relisant et en testant le code produit avec l'IA.
 
 ## Ce que j'ai appris
 
 - Comment fonctionne une authentification moderne, et pourquoi chaque couche existe.
 - Le temps réel : rooms, présence, reconnexions.
 - Qu'une appli qui marche n'est pas une appli sûre. D'où l'audit en cours.
+- Relire du code que je n'ai pas écrit ligne par ligne pour y chercher les failles.

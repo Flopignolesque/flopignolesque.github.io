@@ -17,8 +17,8 @@
     "group": "soft",
     "label": { "fr": "Autonomie", "en": "Self-reliance" },
     "proof": {
-      "fr": "Nocturne : conçu et développé seul, en 3 mois.",
-      "en": "Nocturne: designed and built on my own, in 3 months."
+      "fr": "Nocturne : projet conçu, piloté et déployé seul en 3 mois, avec l'aide d'outils d'IA pour le code.",
+      "en": "Nocturne: designed, led and deployed on my own in 3 months, using AI tools for the code."
     }
   },
   {
