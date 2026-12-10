@@ -10,6 +10,10 @@ links:
   github: "https://github.com/flopignolesque/flopignolesque.github.io"
 ---
 
+## Contexte
+
+J'ai conçu ce site et décidé de ses choix : contenu, structure, sécurité et performances. Le code a été écrit avec l'aide de l'IA, puis relu, testé et déployé par moi.
+
 ## Stack
 
 - **Astro**, en sortie 100 % statique. Aucune page n'a besoin d'un serveur.

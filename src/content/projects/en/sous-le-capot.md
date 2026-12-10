@@ -10,6 +10,10 @@ links:
   github: "https://github.com/flopignolesque/flopignolesque.github.io"
 ---
 
+## Context
+
+I designed this site and made its choices: content, structure, security and performance. The code was written with AI assistance, then reviewed, tested and deployed by me.
+
 ## Stack
 
 - **Astro**, 100% static output. No page needs a server.
