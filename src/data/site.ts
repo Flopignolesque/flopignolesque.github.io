@@ -14,7 +14,7 @@ export const site = {
 
   github: 'https://github.com/flopignolesque',
   githubLabel: 'github.com/flopignolesque',
-  linkedin: '[TODO lien LinkedIn]',
+  linkedin: 'https://www.linkedin.com/in/florian-taesch-wolffer-939b0a355/',
 
   /** Fichiers à déposer dans public/cv/ */
   cv: {

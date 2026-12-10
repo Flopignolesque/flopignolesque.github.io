@@ -1,4 +1,5 @@
 [
+  { "id": "lan", "order": 0, "name": "Réseaux locaux : VLAN, routage", "org": "SAE, BUT R&T", "status": "en cours" },
   { "id": "secnum", "order": 1, "name": "SecNumacadémie", "org": "ANSSI", "status": "prévu", "url": "https://secnumacademie.gouv.fr/" },
   { "id": "cisco-cyber", "order": 2, "name": "Introduction to Cybersecurity", "org": "Cisco Networking Academy", "status": "prévu" },
   { "id": "cisco-net", "order": 3, "name": "Networking Basics", "org": "Cisco Networking Academy", "status": "prévu" },

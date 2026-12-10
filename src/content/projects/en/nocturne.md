@@ -6,9 +6,6 @@ year: "2026"
 tags: [React, Node.js, TypeScript, Socket.io, WebRTC, PostgreSQL, Prisma]
 order: 1
 featured: true
-links:
-  demo: "[TODO lien démo]"
-  github: "[TODO lien GitHub]"
 audit:
   # Set to true once the audit is written: the section will show up on the page.
   visible: false
@@ -30,8 +27,6 @@ I wanted to know if I could build a real-time app end to end, without following 
 - **Database**: PostgreSQL through Prisma.
 - Role and per-channel permissions stored as a bitmask, admin panel and moderation.
 - Security side: every input validated with Zod, HTTP headers with Helmet, rate limiting, captcha on sign-up.
-
-Tested by [TODO nb d'utilisateurs testeurs] people.
 
 ## Challenges
 

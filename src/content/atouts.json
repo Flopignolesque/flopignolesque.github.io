@@ -2,7 +2,7 @@
   { "id": "pix", "order": 1, "group": "certif", "label": { "fr": "PIX niveau 7 complet (896 pix)", "en": "PIX level 7, complete (896 pix)" } },
   { "id": "anglais", "order": 2, "group": "certif", "label": { "fr": "Anglais B2", "en": "English B2" } },
   { "id": "permis", "order": 3, "group": "certif", "label": { "fr": "Permis B, véhiculé", "en": "Driving licence, own car" } },
-  { "id": "thm", "order": 4, "group": "certif", "label": { "fr": "TryHackMe : [TODO profil TryHackMe]", "en": "TryHackMe: [TODO profil TryHackMe]" } },
+  { "id": "thm", "order": 4, "group": "certif", "label": { "fr": "TryHackMe : profil ZeNey", "en": "TryHackMe: profile ZeNey" } },
   {
     "id": "pedagogie", "order": 5,
     "group": "soft",
@@ -33,6 +33,10 @@
   {
     "id": "autres", "order": 8,
     "group": "soft",
-    "label": { "fr": "[TODO autres qualités]", "en": "[TODO autres qualités]" }
+    "label": { "fr": "Esprit d'initiative", "en": "Initiative" },
+    "proof": {
+      "fr": "Blagnion : une appli Android que j'ai lancée pour regrouper notes, emploi du temps et mails de l'IUT de Blagnac.",
+      "en": "Blagnion: an Android app I started to bring grades, timetable and email from IUT Blagnac together in one place."
+    }
   }
 ]

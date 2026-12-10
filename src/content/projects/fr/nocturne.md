@@ -6,9 +6,6 @@ year: "2026"
 tags: [React, Node.js, TypeScript, Socket.io, WebRTC, PostgreSQL, Prisma]
 order: 1
 featured: true
-links:
-  demo: "[TODO lien démo]"
-  github: "[TODO lien GitHub]"
 audit:
   # Passer à true quand l'audit est rédigé : la section apparaîtra sur la page.
   visible: false
@@ -30,8 +27,6 @@ Je voulais savoir si j'étais capable de construire une vraie appli temps réel,
 - **Base de données** PostgreSQL via Prisma.
 - Permissions par rôle et par salon, stockées en bitmask, panel d'administration et modération.
 - Côté sécu : validation de toutes les entrées avec Zod, en-têtes HTTP avec Helmet, limitation du nombre de requêtes, captcha à l'inscription.
-
-Testé par [TODO nb d'utilisateurs testeurs] personnes.
 
 ## Difficultés
 

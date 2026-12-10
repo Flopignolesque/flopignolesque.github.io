@@ -19,8 +19,6 @@ Networks & Telecom university project: design, cable and configure a local netwo
 - Configured the **router** so the VLANs can talk to each other, on **Cisco IOS**.
 - Built and tested the setup in **Packet Tracer**.
 
-[TODO schéma ou capture]
-
 ## What I learned
 
 Splitting a network is also a security measure: a compromised machine in one VLAN can't directly reach the others.

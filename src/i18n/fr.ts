@@ -12,7 +12,7 @@ const fr = {
 
   banner: {
     text: 'Recherche alternance',
-    items: ['Rentrée 2027', 'Toulouse / Blagnac', '[TODO rythme]'],
+    items: ['Rentrée 2027', 'Toulouse / Blagnac', 'Rythme : ~4 sem. IUT / 4 sem. entreprise'],
   },
 
   nav: {
@@ -110,8 +110,8 @@ const fr = {
     intro: "Ce que je fais en dehors des cours. Et ce que ça m'apporte au travail.",
     takeaway: 'Au travail',
     nowPlaying: 'En écoute',
-    nowPlayingTrack: '[TODO titre du morceau]',
-    nowPlayingArtist: 'Florian & amis (Suno)',
+    nowPlayingTrack: 'I Only Want to Be with You',
+    nowPlayingArtist: 'Tommy february6',
   },
 
   contact: {

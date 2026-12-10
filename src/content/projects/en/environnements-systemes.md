@@ -14,7 +14,5 @@ Networks & Telecom university project about getting hands-on with operating syst
 
 ## What I did
 
-- Worked with Linux and Windows Server.
-- Deployed services.
-
-[TODO détails : quels services, quelles distributions, ce qui a posé problème]
+- **Windows Server 2019**: a company network mock-up built in a pair, with an **Active Directory** domain (`foret.pp`) and **DNS**. I handled the server, my teammate the Windows 10 client.
+- **Linux**: getting started and command-line administration.

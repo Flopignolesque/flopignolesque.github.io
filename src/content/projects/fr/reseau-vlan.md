@@ -19,8 +19,6 @@ SAE de BUT Réseaux & Télécoms : concevoir, câbler et configurer un réseau l
 - Configuration du **routeur** pour faire communiquer les VLAN entre eux, sous **Cisco IOS**.
 - Maquette et tests sur **Packet Tracer**.
 
-[TODO schéma ou capture]
-
 ## Ce que j'ai appris
 
 Segmenter un réseau, c'est aussi une mesure de sécurité : une machine compromise dans un VLAN ne voit pas directement les autres.

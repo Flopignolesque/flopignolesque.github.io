@@ -13,7 +13,7 @@ const en: UI = {
 
   banner: {
     text: 'Open to work-study',
-    items: ['September 2027', 'Toulouse / Blagnac', '[TODO rythme]'],
+    items: ['September 2027', 'Toulouse / Blagnac', 'Schedule: ~4 wks school / 4 wks company'],
   },
 
   nav: {
@@ -111,8 +111,8 @@ const en: UI = {
     intro: 'What I do outside class, and what it brings to work.',
     takeaway: 'At work',
     nowPlaying: 'Now playing',
-    nowPlayingTrack: '[TODO titre du morceau]',
-    nowPlayingArtist: 'Florian & friends (Suno)',
+    nowPlayingTrack: 'I Only Want to Be with You',
+    nowPlayingArtist: 'Tommy february6',
   },
 
   contact: {
