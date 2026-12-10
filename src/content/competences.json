@@ -16,7 +16,8 @@
     "items": [
       { "name": "Linux / ligne de commande", "level": "aise" },
       { "name": "Windows", "level": "aise" },
-      { "name": "Windows Server", "level": "aise" }
+      { "name": "Windows Server", "level": "aise" },
+      { "name": "Active Directory / DNS", "level": "aise" }
     ]
   },
   {
@@ -38,7 +39,12 @@
       { "name": "JavaScript", "level": "aise" },
       { "name": "React", "level": "aise" },
       { "name": "Node.js", "level": "aise" },
-      { "name": "SQL", "level": "aise" }
+      { "name": "SQL", "level": "aise" },
+      { "name": "Git / GitHub Actions", "level": "notions" },
+      { "name": "TypeScript", "level": "notions" },
+      { "name": "PostgreSQL / Prisma", "level": "notions" },
+      { "name": "Socket.io / WebRTC", "level": "notions" },
+      { "name": "Kotlin / Jetpack Compose (Android)", "level": "notions" }
     ]
   },
   {
@@ -47,6 +53,7 @@
     "items": [
       { "name": "Sécurité web (injection SQL, hachage)", "level": "aise" },
       { "name": "Bases de la cryptographie", "level": "aise" },
+      { "name": "Authentification (JWT, 2FA TOTP, passkeys)", "level": "notions" },
       { "name": "Wireshark", "level": "notions" },
       { "name": "nmap", "level": "notions" }
     ]
